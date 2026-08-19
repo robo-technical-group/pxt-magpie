@@ -1,5 +1,6 @@
 {
     "name": "magpie",
+    "version": "0.0.1",
     "dependencies": {
         "device": "*",
         "core": "file:../core",
