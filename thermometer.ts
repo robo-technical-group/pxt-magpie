@@ -14,6 +14,7 @@ namespace magpie {
     //% parts="thermometer"
     //% weight=26
     //% group="Thermometer"
+    //% unit.defl=MagpieTemperatureUnit.Fahrenheit
     export function temperature(unit: MagpieTemperatureUnit): number {
         return magpie.__internal.temperature(unit);
     }
