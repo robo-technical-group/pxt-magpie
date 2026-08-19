@@ -3,6 +3,6 @@ namespace magpie {
     //% block="sound level (dB)"
     //% group="Sound"
     export function getSoundLevel(): number {
-        return 0
+        return -1
     }
 }

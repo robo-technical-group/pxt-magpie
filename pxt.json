@@ -23,7 +23,6 @@
         "crank.ts",
         "lightsensor.ts",
         "thermometer.ts",
-        "vibration.ts",
         "buttons.ts",
         "magnetometer.ts",
         "sound.ts"

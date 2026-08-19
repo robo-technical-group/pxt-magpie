@@ -3,6 +3,6 @@ namespace magpie {
     //% block="compass heading (°)"
     //% group="Compass"
     export function getCompassHeading(): number {
-        return 0
+        return -1
     }
 }
