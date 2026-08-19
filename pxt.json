@@ -1,13 +1,29 @@
 {
     "name": "magpie",
     "dependencies": {
-        "device": "*"
+        "device": "*",
+        "core": "file:../core",
+        "accelerometer": "file:../accelerometer",
+        "lightsensor": "file:../lightsensor",
+        "thermometer": "file:../thermometer",
+        "game": "file:../game",
+        "light": "file:../light",
+        "rotary-encoder": "file:../rotary-encoder"
     },
     "files": [
         "main.blocks",
         "main.ts",
         "README.md",
-        "assets.json"
+        "assets.json",
+        "accelerometer.ts",
+        "ns.ts",
+        "internal.ts",
+        "state.ts",
+        "crank.ts",
+        "light.ts",
+        "lightsensor.ts",
+        "thermometer.ts",
+        "vibration.ts"
     ],
     "testFiles": [
         "test.ts"
