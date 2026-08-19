@@ -20,7 +20,6 @@
         "internal.ts",
         "state.ts",
         "crank.ts",
-        "light.ts",
         "lightsensor.ts",
         "thermometer.ts",
         "vibration.ts",
