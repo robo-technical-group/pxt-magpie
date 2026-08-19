@@ -1,5 +1,5 @@
 //% weight=100 color=#000000 icon="\uf520"
-//% groups=['Accelerometer','Buttons','Light','Thermometer','Extras']
+//% groups=['Accelerometer','Buttons','Compass','Light','Sound','Thermometer','Extras']
 namespace magpie {
 }
 

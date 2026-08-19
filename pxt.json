@@ -24,7 +24,9 @@
         "lightsensor.ts",
         "thermometer.ts",
         "vibration.ts",
-        "buttons.ts"
+        "buttons.ts",
+        "magnetometer.ts",
+        "sound.ts"
     ],
     "testFiles": [
         "test.ts"
