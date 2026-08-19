@@ -23,7 +23,8 @@
         "light.ts",
         "lightsensor.ts",
         "thermometer.ts",
-        "vibration.ts"
+        "vibration.ts",
+        "buttons.ts"
     ],
     "testFiles": [
         "test.ts"
